@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelBloom - Discover Your Next Destination</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 🌍 Navbar -->
+    <nav class="navbar">
+        <div class="logo">🌴 TravelBloom</div>
+        <ul class="nav-links">
+            <li><a href="travel_recommendation.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+        <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="Search destinations...">
+            <button onclick="searchRecommendations()">Search</button>
+            <button onclick="clearResults()">Reset</button>
+        </div>
+    </nav>
+
+    <!-- 🏝️ Home Page Section -->
+    <section class="home">
+        <div class="overlay">
+            <h1>Discover Beautiful Places Around the World</h1>
+            <p>Explore beaches, temples, and countries — find your next adventure with TravelBloom.</p>
+            <div class="social-icons" aria-label="Social media links">
+                <a href="#" aria-label="Follow on Facebook" title="Facebook" rel="noopener"><i class="bi bi-facebook"></i></a>
+                <a href="#" aria-label="Follow on Twitter" title="Twitter" rel="noopener"><i class="bi bi-twitter"></i></a>
+                <a href="#" aria-label="Follow on Instagram" title="Instagram" rel="noopener"><i class="bi bi-instagram"></i></a>
+                <a href="#" aria-label="Subscribe on YouTube" title="YouTube" rel="noopener"><i class="bi bi-youtube"></i></a>
+            </div>
+            <div id="results" aria-live="polite" role="region"></div>
+            <div id="timeDisplay" class="time-display"></div>
+        </div>
+    </section>
+
+    <script src="travel_recommendation.js"></script>
+</body>
+</html>
